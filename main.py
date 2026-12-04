@@ -3,6 +3,7 @@ import sys
 from PyQt6.QtWidgets import QApplication
 from ui.main_window import StreamStudioWindow
 from ui.theme import global_qss
+from core.updater import schedule_update_check
 
 
 def main():
@@ -15,6 +16,7 @@ def main():
     app.setStyleSheet(global_qss())
     window = StreamStudioWindow(lang=lang)
     window.show()
+    schedule_update_check(window)
     sys.exit(app.exec())
 
 

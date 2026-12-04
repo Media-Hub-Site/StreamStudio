@@ -24,7 +24,9 @@ from .pages import (
     DashboardPage, ActivityPage, OverlaysPage, VoicesPage, RewardsPage, ConnectionPage,
 )
 
-APP_VERSION = "v1.2.0"
+from core.updater import get_current_version
+
+APP_VERSION = f"v{get_current_version()}"
 
 SAMPLE_VIEWERS = [
     "xX_KamiStreamer_Xx", "NekoValkyrie", "DarkRaiderCL", "PixelSamurai99",
